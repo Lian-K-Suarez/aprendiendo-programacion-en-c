@@ -9,7 +9,7 @@ int main()
         scanf("%lf", &num); 
         if(num < 0)
         {
-            break; //break rompe el codigo si una condicion no se cumple//
+            continue; //continue omite el codigo si una condicion no se cumple//
         }
         suma = suma + num;
     }
