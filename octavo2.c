@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+    int num = 1;
+    do //do indica lo que se debe hacer si se verifica la condición que se le asigna, primero hace do, luego verifica while//
+    {
+        printf(" %d\n",2 * num);
+        num++;
+    } 
+    while(num <=10);
+    return 0;
+}
